@@ -1,0 +1,34 @@
+# Node dependencies
+/node_modules/
+
+# Build output
+/dist/
+/.astro/
+
+# Netlify/Vercel caches and artifacts
+/.netlify/
+.vercel/
+
+# Local env files (do NOT commit secrets)
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc caches
+/.cache/
+
+# Workspace artifacts
+projects.json
